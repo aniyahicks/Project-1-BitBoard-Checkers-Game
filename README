@@ -1,0 +1,21 @@
+#CS Project 1 - BitBoard Checkers Game
+
+## Author
+[Aniya Hicks]
+
+## Description
+[64-bit bitboard representation for all pieces]
+[Red/Black pieces and kings]
+[Move logic (normal moves and captures)]
+[Save/Load functionality Interactive terminal interface]
+
+## Build Instructions
+''' bash
+gcc -o checkers main.c game.c bitops.c
+./checkers
+'''
+
+
+## Notes
+[Challeneges I had was getting the Makefile to compile correctly.]
+[I had use MSYS2 to compile on my Windows machine.]
